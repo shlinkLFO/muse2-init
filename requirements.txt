@@ -1,0 +1,25 @@
+# Core scientific computing
+numpy
+scipy
+pandas
+
+# Data visualization
+matplotlib
+plotly
+
+# Web dashboard
+dash
+
+# LSL (Lab Streaming Layer) for real-time data streaming
+pylsl
+
+# Muse LSL integration
+muselsl
+
+# Standard library modules (no installation needed):
+# - os
+# - csv
+# - time
+# - sys
+# - atexit
+# - typing
